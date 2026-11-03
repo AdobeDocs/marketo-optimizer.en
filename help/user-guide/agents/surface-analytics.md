@@ -77,7 +77,7 @@ Surface Analytics can answer questions that span both [!DNL Marketo Engage] and 
 ## Limitations {#limitations}
 
 | Limitation | Detail |
-|---|---|
+| --- | --- |
 | Editing or creating records | Not supported. Surface Analytics only reads and reports on existing data. |
 | Human-readable names in results | Not always available. Some reports show an internal ID, such as a journey or email ID, instead of a name. |
 | Duplicate report cards | A single question can occasionally return more than one report card for the same result. |

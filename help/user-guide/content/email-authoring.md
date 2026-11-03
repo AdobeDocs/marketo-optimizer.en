@@ -74,8 +74,7 @@ Following HTML and CSS best practices helps ensure consistent rendering across e
 
 Use the visual content design space to define the structure and content of the email. By adding and moving structural components with simple drag-and-drop actions, you can design the layout and organization of the email content within seconds.
 
-1. From the _[!UICONTROL Design your email]_ page, select the **[!UICONTROL Design from scratch]** option.
-
+1. From the _[!UICONTROL Create your email]_ page, select the **[!UICONTROL Design from scratch]** option.
 
 1. In the _[!UICONTROL Create email]_ dialog, choose the type of email content that you want to author.
 
@@ -122,9 +121,40 @@ You can personalize the imported content as needed with the visual email editor 
 
 When you open the email design space, use the **[!UICONTROL Select design template]** section to start from a built-in sample template or a saved custom template. See [Use a template in an email](./templates.md#use-in-journey) for the full workflow.
 
+You can choose from:
+
+* **Sample templates** - Built-in email templates provided by Adobe.
+* **Saved templates** - Custom templates that you created from scratch or saved from existing email content.
+
+>[!BEGINTABS]
+
+>[!TAB Saved templates]
+
+On the _[!UICONTROL Create your email]_ page, the _[!UICONTROL Sample templates]_ tab is selected by default. To use a custom template, select the **[!UICONTROL Saved templates]** tab.
+
 >[!NOTE]
 >
 >Saved templates can have governance (content locking) settings applied to one or more components. The visual design space provides guidelines about locked components when you [author an email from a governed template](./template-content-governance.md).
+
+The list displays all email templates created in the current sandbox. You can sort them by **[!UICONTROL Name]**, **[!UICONTROL Last modified]**, and **[!UICONTROL Last created]**.
+
+![Choose a saved template](./assets/templates-design-saved-sort-by.png){width="800" zoomable="yes"}
+
+Select the template that you want from the list to display a preview. In preview mode, use the right and left arrows to navigate between templates in the selected category (sample or saved).
+
+![Preview the saved template](./assets/templates-design-saved-preview.png){width="800" zoomable="yes"}
+
+When the preview matches what you want to use, click **[!UICONTROL Use this template]** at the top right of the preview window.
+
+This action copies the content into the visual email design space, where you can edit it as needed.
+
+>[!TAB Sample templates]
+
+[!DNL Adobe Marketo Optimizer] provides a selection of built-in templates that you can use to create emails and email templates.
+
+![Choose a template provided by Adobe](./assets/templates-design-samples.png){width="800" zoomable="yes"}
+
+>[!ENDTABS]
 
 ## Add structure and content {#structure-content}
 
