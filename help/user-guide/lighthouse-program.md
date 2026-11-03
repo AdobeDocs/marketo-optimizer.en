@@ -1,10 +1,10 @@
 ---
-title: Adobe Marketo Optimizer Lighthouse Program
+title: Marketo Optimizer Lighthouse Program
 description: Learn about eligibility, access, entitlements, and terms for the Adobe Marketo Optimizer Lighthouse program.
 index: false
 hide: true
 ---
-# [!DNL Adobe Marketo Optimizer] Lighthouse program
+# [!DNL Marketo Optimizer] Lighthouse program
 
 >[!AVAILABILITY]
 >
@@ -46,7 +46,7 @@ The asset creation limit applies to each of the following categories:
 >
 >These limits are subject to change throughout the program.
 
-## Access guide {#access-guide}
+## Access and participation {#access}
 
 Adobe contacts eligible customers directly with an invitation and onboarding instructions. If you are interested in participating, contact your Adobe Account Team to check your eligibility.
 
