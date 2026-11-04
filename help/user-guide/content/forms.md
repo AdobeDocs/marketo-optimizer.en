@@ -38,6 +38,8 @@ The amount of information that the form should capture depends on the value of t
 
 To access forms in [!DNL Marketo Optimizer], go to the left navigation and click **[!UICONTROL Content Management]** > **[!UICONTROL Forms]**. This action opens a listing page that displays all forms created in the instance.
 
+Use this list to access and manage existing forms. To [create a form](#new-form), use the _[!UICONTROL Programs]_ tree structure.
+
 ![Access the forms library](./assets/forms-list.png){width="800" zoomable="yes"}
 
 The system sorts the table by the _[!UICONTROL Modified]_ column, showing the most recently updated forms at the top by default. Click the column title to change between ascending and descending.
@@ -74,7 +76,7 @@ There are several things to consider before you start building reusable forms in
 
 * Determine what forms you need. 
 
-   It may be possible to use only four standard forms. One for accessing downloadable content, one for accessing premium webpages, one for viewing videos, and one for registering for things like webinars. If you ever need to change a field in a form, it's easier to update four standard forms that are used globally instead of changing multiple forms spread across all of your marketing programs. 
+  It could be that you need to use only four standard forms. One for accessing downloadable content, one for accessing premium webpages, one for viewing videos, and one for registering for things like webinars. If you ever need to change a field in a form, it's easier to update four standard forms that are used globally instead of changing multiple forms spread across all of your marketing programs. 
    
    <!-- Global forms also make progressive profiling much easier to implement. -->
    
@@ -82,15 +84,15 @@ There are several things to consider before you start building reusable forms in
 
    Consider using shorter forms, since they are proven to be better for conversions. When you think through each form, decide what fields are reasonable and necessary for its purpose.
 
-   Consider whether to pre-fill form fields, so that basic information, such as name and email, is pre-filled. But other information, such as job title and size of the organization, is not. This way, the visitor needs to fill only two fields and submit the form. You can also use a social form fill with data from Facebook or Twitter. 
+   Consider whether to pre-fill form fields, so that basic information, such as name and email, is pre-filled. But other information, such as job title and size of the organization, is not. This way, the visitor needs to fill only two fields and submit the form. You can also use a social form fill with data from social media platforms. 
 
 * Plan what follow-up page is displayed after a visitor submits a form (_thank you_ page). 
 
-   Does everyone get the same page or is it dynamic and based on their data? For example, someone in the healthcare industry might see a different page content than someone in the tech industry.
+   Does everyone get the same page or is it dynamic and based on their data? For example, someone in the healthcare industry sees different page content than someone in the tech industry.
    
 * Consider whether to bypass a form entirely if you already have the information you need.
 
-   When you allow a form bypass for a known person who visits your landing page, they can simply access the content directly. Bypassing the form provides a more streamlined visitor experience.
+   When you allow a form bypass for a known person who visits your landing page, they can access the content directly. Bypassing the form provides a more streamlined visitor experience.
 
 ### Add a new form {#new-form}
 
@@ -98,9 +100,19 @@ There are several things to consider before you start building reusable forms in
 >id="ajo-b2b-prime_lp_form_preset"
 >title="Select a preset"
 >abstract="Choose a predefined preset that contains the connection to be used and a predefined dataset for your form."
->additional-url="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/prime/admin/channels/configuration-presets-forms#create-preset" text="Create a form preset"
+>additional-url="https://experienceleague.adobe.com/en/docs/marketo-optimizer/user/admin/channels/configuration-presets-forms#create-preset" text="Create a form preset"
 
-You can create a form in [!DNL Marketo Optimizer] by clicking **[!UICONTROL Create form]** at the top right of the _[!UICONTROL Forms]_ list page.
+Create a form in a program or a folder within a program from the _[!UICONTROL Programs]_ tree structure.
+
+1. On the left navigation, expand **[!UICONTROL Marketing Management]** and select **[!UICONTROL Programs]**.
+
+1. Locate the program or a folder within the program where you want to create the form. 
+
+   If needed, [create a program](../marketing/programs.md#create-program) first.
+
+1. Click the _More_ icon (**...**) next to the program or folder name and select **[!UICONTROL Create form]**.
+
+   ![Create a new form from the programs tree](../marketing/assets/email-create-from-programs-tree.png){width="425"}
 
 1. In the _[!UICONTROL Create form]_ dialog, enter a useful **[!UICONTROL Name]** (required) and **[!UICONTROL Description]** (optional).
 
@@ -119,21 +131,19 @@ You can create a form in [!DNL Marketo Optimizer] by clicking **[!UICONTROL Crea
 
 1. Click **[!UICONTROL Create]**.
 
-   The form details page opens with a default basic form definition.
+   The form details page opens.
 
    ![Default form content](assets/form-new-default-content.png){width="700" zoomable="yes"}
 
-### Change the default form design {#design}
+1. Click **[!UICONTROL Edit form]** and use the visual design tools to define form content as needed:
 
-Use the visual design tools to change the form content as needed:
+   * [Add fields](./form-design.md#add-field)
+   * [Change field styling](./form-design.md#field-styling)
+   * [Reorder fields](./form-design.md#field-reorder)
+   * [Change submit button text and styling](./form-design.md#submit-button)
+   * [Change the form styling](./form-design.md#form-styling)
 
-* [Add fields](./form-design.md#add-field)
-* [Change field styling](./form-design.md#field-styling)
-* [Reorder fields](./form-design.md#field-reorder)
-* [Change submit button text and styling](./form-design.md#submit-button)
-* [Change the form styling](./form-design.md#form-styling)
-
-Click **[!UICONTROL Save & close]** to save your form content design changes and go to the form details.
+   Click **[!UICONTROL Save & close]** to save your form content design changes and return to the form details.
 
 ### Set the thank you page {#thank-you-page}
 
@@ -161,7 +171,7 @@ Click the name of any form in the list page to open the form details page. You c
 
 >[!NOTE]
 >
->If a published form is in use by a landing page or landing page template, you cannot edit the content or change the thank-you page. You can create a draft version if you want to make changes to the form.
+>If a published form is in use by a landing page or landing page template, you cannot edit the content or change the thank you page. You can create a draft version if you want to make changes to the form.
 
 ![View details for a published form](assets/form-details-published.png){width="600" zoomable="yes"}
 
@@ -200,7 +210,7 @@ If the form is currently in use, the action opens an informational dialog that a
 
 ## Duplicate forms {#duplicate-forms}
 
-Duplicate a form as a quick and easy way to create a new form using an existing form as a starting point for your form design.
+Duplicate a form to create a new form using an existing form as a starting point for your form design.
 
 You can duplicate a form using either of the following methods:
 
@@ -213,7 +223,7 @@ In the dialog, enter a useful name (unique) and description. Click **[!UICONTROL
 
 ![Name and description for the duplicate form](assets/form-duplicate-dialog.png){width="400"}
 
-Edit the duplicate form to change the name as needed and alter the form for its intended use. 
+To change the name as needed and alter the form for its intended use, edit the duplicate form. 
 
 ## Edit forms {#edit-forms}
 

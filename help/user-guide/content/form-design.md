@@ -78,7 +78,7 @@ Form fields are used to capture person profile data that can be used to target p
 
    * **[!UICONTROL Placeholder]** - The placeholder value for the field that gives the visitor an example of what is expected for the field.
 
-   * **[!UICONTROL Instructions]** - Instructive text that helps the visitor to complete the field. Enter the text that you want to display as _hover text_ for the field.
+   * **[!UICONTROL Instructions]** - Instructive text that helps the visitor complete the field. Enter the text that you want to display as _hover text_ for the field.
 
       >[!TIP]
       >
@@ -88,7 +88,7 @@ Form fields are used to capture person profile data that can be used to target p
 
    * **[!UICONTROL Default value]** - Use this option to specify a default value for the field. 
 
-   * **[!UICONTROL Validation message]** - Use this option to specify a validation message for the field. This message is displayed if the visitor enters an invalid value for the field. The _[!UICONTROL Standard]_ message is set by default. Choose **[!UICONTROL Custom]** and enter your own message. 
+   * **[!UICONTROL Validation message]** - Use this option to specify a validation message for the field. This message is displayed if the visitor enters an invalid value for the field. The system sets the _[!UICONTROL Standard]_ message by default. Choose **[!UICONTROL Custom]** and enter your own message. 
 
    * **[!UICONTROL Max length]** - Enter the maximum number of characters that can be entered into the field.
 
@@ -100,7 +100,7 @@ Form fields are used to capture person profile data that can be used to target p
 
    * **[!UICONTROL Prefilled Enabled]** - Select the checkbox to populate the field from the profile information if available.
 
-   * **[!UICONTROL Enable input mask]** - Select the checkbox to restrict input from your visitor using an input mask. For example, you may want visitors to enter phone numbers in a specific format. In the dialog, enter the mask using `9` for any number, `a` for any letter, and `*` for either.
+   * **[!UICONTROL Enable input mask]** - Select the checkbox to restrict input from your visitor using an input mask. For example, you might want visitors to enter phone numbers in a specific format. In the dialog, enter the mask using `9` for any number, `a` for any letter, and `*` for either.
 
       ![Define an input mask for the field](assets/form-field-mask-input-dialog.png){width="550" zoomable="yes"}
 
@@ -118,7 +118,7 @@ Select the **[!UICONTROL Styles]** tab in the right panel to change the styling 
 
    ![Set the label styles for the form field](assets/form-field-styles-label.png){width="600" zoomable="yes"}
 
-* **[!UICONTROL Border]** - Click the **[!UICONTROL Border color]** square to open the popup color picker and choose a color for the border. You can define a border for the field, including the color and line width. Clear the checkbox to remove the displayed field border. You can also change the border size (pixel width), style, and radius setting for the corners.
+* **[!UICONTROL Border]** - Click the **[!UICONTROL Border color]** square to open the popup color picker and choose a color for the border. You can define a border for the field, including the color and line width. To remove the displayed field border, clear the checkbox. You can also change the border size (pixel width), style, and radius setting for the corners.
 
    ![Set the border styles for the form field](assets/form-field-styles-border.png){width="600" zoomable="yes"}
 
@@ -142,7 +142,7 @@ Add [structural components](./structure-components.md) to the form and move fiel
 
 Click the _Delete_ icon ( ![Delete icon](../assets/do-not-localize/icon-delete.svg) ) in the toolbar or the right panel to delete a selected field. In the confirmation dialog, click **[!UICONTROL Delete]**.
 
-Click the _Duplicate_ icon ( ![Duplicate icon](../assets/do-not-localize/icon-duplicate.svg) ) in the toolbar or the right panel to duplicate a selected field. The new field is displayed just below the original field. Click **[!UICONTROL Select field attribute]** to set the attribute for the field. Set the field type, details, and styles as needed.
+Click the _Duplicate_ icon ( ![Duplicate icon](../assets/do-not-localize/icon-duplicate.svg) ) in the toolbar or the right panel to duplicate a selected field. The new field is displayed below the original field. Click **[!UICONTROL Select field attribute]** to set the attribute for the field. Set the field type, details, and styles as needed.
 
 ![Delete and duplicate icons for form fields](assets/form-field-delete-duplicate.png){width="600" zoomable="yes"}
 
@@ -166,7 +166,7 @@ Select the **[!UICONTROL Styles]** tab in the right panel to change the styling 
 
 * **[!UICONTROL Label]** - The label styling controls the visual characteristics for the text inside the button. You can set the font size, line height, text style, and text alignment. Click the **[!UICONTROL Font color]** square to open the popup color picker and choose a color for the label text.
 
-* **[!UICONTROL Border]** - Click the **[!UICONTROL Border color]** square to open the popup color picker and choose a color for the border. You can define a border for the button, including the color and line width. Clear the checkbox to remove the displayed button border. You can also change the border size (pixel width), style, and radius setting for rounded corners.
+* **[!UICONTROL Border]** - Click the **[!UICONTROL Border color]** square to open the popup color picker and choose a color for the border. You can define a border for the button, including the color and line width. To remove the displayed button border, clear the checkbox. You can also change the border size (pixel width), style, and radius setting for rounded corners.
 
 * **[!UICONTROL Size]** - Select a size setting to determine the display width for the button. Choose _[!UICONTROL Full width]_, _[!UICONTROL Half width]_, or _[!UICONTROL Auto]_. The padding adjusts according to the size and alignment settings.
 
@@ -200,7 +200,7 @@ _To define a custom CSS for the form:_
 
 1. Click **[!UICONTROL Close]**.
 
-1. (Optional) Paste the copied code into your favorite CSS tool and edit the CSS to reflect the styling that you want.
+1. (Optional) Paste the copied code into your CSS tool and edit the CSS to reflect the styling that you want.
 
 1. Click **[!UICONTROL Add custom CSS]** in the right panel.
 
@@ -214,7 +214,7 @@ _To define a custom CSS for the form:_
 
 ### Manual styling {#manual-styling}
 
-Change the settings in the right panel to define the display for the whole form. 
+To define the display for the whole form, change the settings in the right panel. 
 
 * **[!UICONTROL Background color]** - Select the checkbox to apply a background color around the form area. White is the default color. Click the color square to open the popup color picker and choose a color for the form background.
 

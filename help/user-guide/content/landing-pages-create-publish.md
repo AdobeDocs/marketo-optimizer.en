@@ -53,11 +53,17 @@ To direct members of a journey audience to a defined web page when they click a 
 
 _To create a landing page:_
 
-1. Go to the left navigation and select **[!UICONTROL Content Management]** > **[!UICONTROL Landing pages]**.
+1. On the left navigation, expand **[!UICONTROL Marketing Management]** and select **[!UICONTROL Programs]**.
 
-1. From the landing page list, click **[!UICONTROL Create landing page]**.
+1. In the _[!UICONTROL Programs]_ tree structure, locate the program or a folder within the program where you want to create the landing page. 
 
-1. Enter a **[!UICONTROL Title]** (required) and **[!UICONTROL Description]** (optional).
+   If needed, [create a program](../marketing/programs.md#create-program) first.
+
+1. Click the _More_ icon (**...**) next to the program or folder name and select **[!UICONTROL Create landing page]**.
+
+   ![Create a new landing page from the programs tree](../marketing/assets/email-create-from-programs-tree.png){width="400"}
+
+1. In the _[!UICONTROL Create landing page]_ dialog, enter a **[!UICONTROL Title]** (required) and **[!UICONTROL Description]** (optional).
 
    Title and description criteria:
 
@@ -66,7 +72,7 @@ _To create a landing page:_
    * Alpha, numeric, and special characters are allowed.
    * Reserved characters are **_not allowed_**: `\ / : * ? " < > |`
 
-   ![Create landing page](assets/landing-page-create.png){width="600"}
+   ![Create landing page](assets/landing-page-create.png){width="425"}
 
 1. Select a **[!UICONTROL Preset]**.
 
@@ -78,11 +84,13 @@ _To create a landing page:_
 
    ![New landing page - primary page properties](assets/landing-page-primary-new-properties.png){width="700" zoomable="yes"}
 
+<!--
 1. To add a subpage (for example, a thank-you or error page), click the **+** icon.
 
    You can add up to two subpages per landing page.
+-->
 
-After you configure and design the primary page and any subpages, [test your landing page](#test-landing-page) before you publish it.
+After you configure and design the page, [test your landing page](#test-landing-page) before you publish it.
 
 >[!CAUTION]
 >
@@ -143,7 +151,7 @@ After you select your preferred method for starting the landing page design, use
 
 ### Design from scratch {#design-from-scratch}
 
-Use the visual content design space to define the structure and content of the landing page. By adding and moving structural components with simple drag-and-drop actions, you can design the layout and organization of the page content within seconds.
+Use the visual content design space to define the structure and content of the landing page. By adding and moving structural components with simple drag-and-drop actions, you can design the layout and organization of the page content quickly.
 
 1. From the design home page, select the **[!UICONTROL Design from scratch]** option.
 
@@ -231,11 +239,11 @@ When the landing page settings and content are defined, you can use test profile
 
    +++Add test profiles
 
-   For **[!UICONTROL Identity namespace]**, click the _Select_ icon ( ![Select icon](../assets/do-not-localize/icon-select-data.svg) ) and choose the `Email` namespace to use to test profiles.
+   For **[!UICONTROL Identity namespace]**, click the _Select_ ( ![Select icon](../assets/do-not-localize/icon-select-data.svg) ) icon and choose the `Email` namespace to test profiles.
 
    ![Manage test profiles set Email identity namespace](assets/manage-test-profiles.png){width="700" zoomable="yes"}
 
-   In the **[!UICONTROL Identity value]** field, enter the email address to identify the test profile and click **[!UICONTROL Add profile]**. You can repeat this to add multiple profiles.
+   In the **[!UICONTROL Identity value]** field, enter the email address to identify the test profile and click **[!UICONTROL Add profile]**. To add multiple profiles, you can repeat this.
 
    ![Manage test profiles add profiles](assets/manage-test-profiles-add.png){width="700" zoomable="yes"}
 
