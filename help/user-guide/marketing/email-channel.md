@@ -46,7 +46,7 @@ The email state determines action availability:
 | Edit properties, actions, and content | Yes | No | No |
 | Personalize email | Yes | No | No |
 | Analyze email | Yes | No | No |
-| Publish | Yes, once blocking alerts are resolved | Already published | Published automatically |
+| Publish | Yes, when blocking alerts are resolved | Already published | Published automatically |
 | Duplicate | Yes | Yes | No |
 | Rename | Yes | No | No. You name the copy when you select it. |
 | Delete | Yes | No | No. Delete the _Send email_ node instead. |

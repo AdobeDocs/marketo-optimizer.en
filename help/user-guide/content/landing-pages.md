@@ -13,11 +13,11 @@ feature_v2:
 ---
 # Landing pages
 
-A landing page is a standalone web page where you can direct contacts and customers after they click a linked item in an email, SMS message, or any digital location. You can incorporate these pages into your journeys to get your prospects and customers to view your messages on the web and progress along in your journeys.
+A landing page is a standalone web page where you can direct contacts and customers after they click a linked item in an email, SMS message, or any digital location. To get your prospects and customers to view your messages on the web and progress in your journeys, you can incorporate these pages into your journeys.
 
 Common use cases for landing pages:
 
-* Provide opt in or opt out of marketing communications or a specific service. Use a link in an email or other communication to a targeted list.
+* Provide an opt-in or opt-out of marketing communications or a specific service. Use a link in an email or other communication to a targeted list.
 * Collect consent before sending communications and send a confirmation email upon opt-in or opt-out.
 * Capture or update profile data (progressive profiling, preferences, registrations, and similar scenarios) using forms on landing pages.
 * Direct people to campaign-specific information designed for your journey orchestration.
@@ -35,17 +35,19 @@ Common use cases for landing pages:
 
 To direct members of a journey audience to a defined web page when they click a specific link, create a landing page in [!DNL Marketo Optimizer]: 
 
-1. [Create the page](./landing-pages-create-publish.md#create-landing-page) - Select a preset, set up the primary page, and add any required subpages.
+1. [Create the page](./landing-pages-create-publish.md#create-landing-page) - Start from the Programs tree structure, select a preset, set up the primary page.
 1. [Design the landing page content](./landing-page-design.md) - Build the page content using drag-and-drop visual design components.
 1. [Test the landing page](./landing-pages-create-publish.md#test-landing-page) - Preview the page and test form behavior.
 1. [Publish the landing page](./landing-pages-create-publish.md#publish-landing-page) - Publish to make the page live and available for linking.
 1. [Link to the page from your journey](#link-to-landing-page) - Add the landing page URL to an email, SMS, or journey action so that recipients can reach it.
 
-For example, you can create and design landing pages to direct your users to online information. The page could include a form where they can opt in or opt out from receiving your communications. Or it could be an opportunity to subscribe to a recurring communication, such as a newsletter.
+For example, to direct your users to online information, you can create and design landing pages. The page could include a form where they can opt in or opt out from receiving your communications. Or it could be an opportunity to subscribe to a recurring communication, such as a newsletter.
 
 ## Access and manage landing pages {#access-manage-landing-pages}
 
 To access landing pages in [!DNL Marketo Optimizer], go to the left navigation and expand **[!UICONTROL Content Management]**. Then select **[!UICONTROL Landing pages]**. This action displays a list of all landing pages created in the instance.
+
+Use this list to access and manage existing landing pages. To [create a landing page](./landing-pages-create-publish.md#create-landing-page), use the _[!UICONTROL Programs]_ tree structure.
 
 ![Access the landing pages library](./assets/landing-pages-list.png){width="800" zoomable="yes"}
 
@@ -193,7 +195,7 @@ This action opens a confirmation dialog. You can abort the process by clicking *
 
 ## Link to a landing page {#link-to-landing-page}
 
-As a marketer or creative that produces email, fragment, and page content, you can embed links to the published (live) landing pages that are created in your [!DNL Marketo Optimizer] instance.
+As a marketing or creative professional who produces email, fragment, and page content, you can embed links to the published (live) landing pages that are created in your [!DNL Marketo Optimizer] instance.
 
 1. As you work in the visual design space for a fragment, email, landing page, or template, select an excerpt of text, a button component, or an image component for the link.
 
