@@ -29,11 +29,11 @@ The program is intended to help customers set up their use cases and provide pro
 | Item | Allocation |
 | --- | --- |
 | AI Credits | 500,000 |
-| Asset creation | Up to 25 unique assets per category |
+| Asset creation | Up to 25 unique assets per category, except emails (up to 50) |
 | Features | All features included in the product |
 | Program duration | 90 days |
 
-The asset creation limit applies to each of the following categories:
+Asset creation limits apply to the following categories:
 
 * Dynamic and static lists
 * Forms and landing pages
@@ -44,7 +44,7 @@ The asset creation limit applies to each of the following categories:
 
 >[!NOTE]
 >
->These limits are subject to change throughout the program.
+>These limits, and feature functionality included within the trial version of [!DNL Adobe Marketo Optimizer], are all subject to change throughout the duration of this program.
 
 ## Access and participation {#access}
 
@@ -64,15 +64,19 @@ The program ends when any of the following occurs:
 
 * You purchase a paid license.
 * The program expiration date is reached, 90 days after access is provisioned.
+* Adobe ends the trial (Lighthouse program) for your organization at its discretion.
 
 >[!IMPORTANT]
 >
 >* Access is time-bound and ends no later than 90 days after it begins, unless you move to the paid product before then.
 >* After the 90-day program ends, Adobe works to de-provision the product during the following 90 days.
 >* Adobe reserves the right to modify, suspend, or end the program or any customer's access at any time.
+>* As a free trial offering, [!DNL Adobe Marketo Optimizer] is made available to the applicable customer "AS-IS" and without any representations, warranties, or guarantees of any kind from Adobe.
 >* Program features and capabilities may change during the program.
->* Continued usage and data retention after the program require a paid license.
+>* Continued usage after the program requires a paid license.
 >* Program participation does not automatically convert to a paid offering.
+
+Following the end of the trial period, Adobe retains all data created or used in connection with [!DNL Adobe Marketo Optimizer] for a reasonable time. Full access to this retained data may be restored upon purchase of a paid subscription license to [!DNL Adobe Marketo Optimizer]. If not purchased, Adobe deletes the retained data in accordance with its data retention policies.
 
 To continue using [!DNL Adobe Marketo Optimizer] after the program, work with your Adobe Account Team to move to the paid product before your program access ends.
 
