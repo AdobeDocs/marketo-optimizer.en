@@ -6,6 +6,7 @@ user-guide-description: Learn about Adobe Marketo Optimizer and how you can use 
 # Marketo Optimizer User Guide {#user}
 
 + [Adobe Marketo Optimizer documentation](guide-overview.md)
++ {hide-from-toc} [Lighthouse program](./lighthouse-program.md)
 + Data foundation {#data-foundation}
    + [Data architecture](./data-architecture.md)
    + [Interoperability with Marketo Engage](./marketo-interoperability.md)
