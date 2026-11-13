@@ -11,9 +11,9 @@ feature_v2:
 
 # Reports
 
-The [!UICONTROL Reports] tab gives you performance insights across [!DNL Adobe Marketo Optimizer], including journey engagement, email performance, and web activity. On the left navigation, select **[!UICONTROL Reports]** to open it.
+The _[!UICONTROL Reports]_ page gives you performance insights across [!DNL Adobe Marketo Optimizer], including journey engagement, email performance, and web activity. On the left navigation, select **[!UICONTROL Reports]** to open it.
 
-Each report is built on [!DNL Adobe Customer Journey Analytics] and embedded directly in [!DNL Marketo Optimizer]. Click the _List_ icon ( ![List icon](../assets/do-not-localize/icon-table-of-contents.svg) ) to use the **[!UICONTROL Table of contents]** panel on the left to jump between sections. 
+Each report is built using [!DNL Adobe Customer Journey Analytics] capabilities and embedded directly in [!DNL Marketo Optimizer]. Click the _List_ icon ( ![List icon](../assets/do-not-localize/icon-table-of-contents.svg) ) to use the **[!UICONTROL Table of contents]** panel on the left to jump between sections. 
 
 ![Reports page listing Person Journey Overview, Engagement, Email Engagement, and Web Engagement sections](./assets/reports-table-of-contents.png){width="800" zoomable="yes"}
 
@@ -37,7 +37,7 @@ The [!UICONTROL Reports] tab organizes pre-built reports into four sections. Eac
 Some reports focus on a single record instead of a section-wide view and are accessed from a different area in the application.
 
 * For email send-time optimization performance, open the report from the [!UICONTROL Coworker] chat interface. For steps, see [Email send-time optimization](../marketing/email-send-time-optimization.md#reporting).
-* For a person's progress through a single journey, open the [Person Journey Individual report](./person-journey-individual-report.md) from within that journey.
+* For person journey performance, open the [Person Journey Individual report](./person-journey-individual-report.md) from within a live or finished journey. After opening the report, you can select multiple journeys to include.
 
 ## Export a report {#export-a-report}
 

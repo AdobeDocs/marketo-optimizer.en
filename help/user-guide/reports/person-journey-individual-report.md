@@ -1,6 +1,6 @@
 ---
-title: Person Journey Individual Report
-description: Learn about the Person Journey Individual report in Adobe Marketo Optimizer, which shows completion, engagement, and email metrics for one journey.
+title: Person Journey Details Report
+description: Learn about the Person Journey deatils report in Adobe Marketo Optimizer, which shows completion, engagement, and email metrics for selected journeys.
 product_v2:
   - id: a8deb403-4b0c-4f5a-95c6-5e5bedc292ed
     internal-label: Marketo Optimizer
@@ -9,11 +9,11 @@ feature_v2:
     internal-label: Reporting
 ---
 
-# Person Journey Individual report
+# Person Journey details report
 
 <!-- SPHR-39120: UX plans to move the Journey activity flow tile to the top of the report. Update the tile order in this page when that ships. -->
 
-Click **[!UICONTROL View Report]** for a live or finished person journey to see its performance, including status, engagement, email metrics, and activity flow.
+Click **[!UICONTROL View Report]** for a live or finished person journey to see its performance metrics and activity flow. After opening the report, you can select multiple journeys to include in the report.
 
 >[!PREREQUISITES]
 >
@@ -30,31 +30,35 @@ You can [change the date range](./reports-overview.md#change-the-date-range) for
 
 Select **[!UICONTROL Share]** at the top of the report to download or schedule an export of the data. See [_Export a report_](./reports-overview.md#export-a-report) in the Reports overview.
 
-![Person Journey Individual report showing journey status, completion trend, and engagement tiles.](./assets/reports-individual-journey.png){width="700" zoomable="yes"}
+![Person Journey Individual report with Journey Name (Event) and Persona (Event) filters above journey status, completion trend, and engagement tiles.](./assets/reports-individual-journey.png){width="700" zoomable="yes"}
 
 ## Filters {#filters}
 
-The report filters are scoped to the current journey.
+The report initially shows the journey you opened it from. Use the filters at the top of the report to change which journeys and personas are included.
 
-* **[!UICONTROL Journey Name (Event)]** - Pre-set to the journey you opened the report from.
-* **[!UICONTROL Persona (Event)]** - (_Not yet supported_) Filter the report to people who match a specific [derived persona](../audiences/personas.md#filter-by-derived-persona). Default is [!UICONTROL No filter].
+* **[!UICONTROL Journey Name (Event)]** - Pre-set to the journey you opened the report from. Open the filter list and select the journeys to include. You can select multiple journeys.
+* **[!UICONTROL Persona (Event)]** - Filter the report to people who match a specific [derived persona](../audiences/personas.md#filter-by-derived-persona). Default is [!UICONTROL No filter].
 
-Select **[!UICONTROL Reset all]** to clear the _[!UICONTROL Persona (Event)]_ filter and return to the default view.
+![Person Journey report with the Journey Name (Event) filter list open and three journeys selected, alongside the Persona (Event) filter.](./assets/reports-person-journey-details-filters.png){width="700" zoomable="yes"}
+
+To filter by persona, open the **[!UICONTROL Persona (Event)]** filter list at the top of the report and select the values to include.
+
+Select **[!UICONTROL Reset all]** to reset the report filters.
 
 ## Person status and engagement {#person-status-and-engagement}
 
 This section presents four tiles:
 
-* **[!UICONTROL Status of persons in the journey]** - Breaks down persons in the journey into _[!UICONTROL Completed]_ and _[!UICONTROL In Progress]_ categories, with corresponding percentages.
-* **[!UICONTROL Completed persons over time]** - A line chart that tracks the number of persons who completed the journey over the selected date range.
-* **[!UICONTROL Engaged vs not engaged persons]** - Breaks down persons in the journey into _[!UICONTROL Engaged]_ and _[!UICONTROL Not engaged]_ categories, with corresponding percentages.
-* **[!UICONTROL Engaged persons]** - The total number of persons who qualify as engaged in the journey.
+* **[!UICONTROL Status of people in the journey]** - Breaks down people in the journey into _[!UICONTROL Completed]_ and _[!UICONTROL In Progress]_ categories, with corresponding percentages.
+* **[!UICONTROL Completed persons over time]** - A line chart that tracks the number of people who completed the journey over the selected date range.
+* **[!UICONTROL Engaged vs not engaged persons]** - Breaks down people in the journey into _[!UICONTROL Engaged]_ and _[!UICONTROL Not engaged]_ categories, with corresponding percentages.
+* **[!UICONTROL Engaged persons]** - The total number of people who qualify as engaged in the journey.
 
 ## Email performance {#email-performance}
 
 The [!UICONTROL Email performance] table shows delivery and engagement metrics for each email sent in the journey. For the same email metrics across all journeys, see the [Email Engagement report](./email-engagement-report.md).
 
-![Email performance table showing sent, delivered, opened, and clicked metrics for one email.](./assets/reports-individual-journey-email-performance.png){width="700" zoomable="yes"}
+![Email performance table showing sent, delivered, opened, and clicked metrics for three emails.](./assets/reports-individual-journey-email-performance.png){width="700" zoomable="yes"}
 
 [!UICONTROL Email performance] table columns:
 
@@ -69,6 +73,6 @@ The [!UICONTROL Email performance] table shows delivery and engagement metrics f
 
 ## Journey activity flow {#journey-activity-flow}
 
-The [!UICONTROL Journey activity flow] visualization shows the path that persons take through the journey, starting from the _[!UICONTROL Add Person to Journey]_ activity. Each node shows the number of path views for that activity.
+The [!UICONTROL Journey activity flow] visualization shows the path that persons take through the journey, starting from the _[!UICONTROL Add Person to Journey]_ activity. Each node shows the number of views for that activity.
 
-![Journey activity flow visualization showing path views from Add Person to journey through email delivery.](./assets/reports-individual-journey-activity-flow.png){width="700" zoomable="yes"}
+![Journey activity flow visualization showing path views from Add Person to Journey through Send Email and email bounce activities.](./assets/reports-individual-journey-activity-flow.png){width="700" zoomable="yes"}

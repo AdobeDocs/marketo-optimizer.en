@@ -13,7 +13,7 @@ feature_v2:
 
 <!-- SPHR-39571: Audience, Company Name, Company Industry, and Region filters, plus the report title/subtitle rename, are planned under SPHR-32471 (not yet shipped) and should be documented separately once delivered  -->
 
-Use the [!UICONTROL Web Engagement] report to review the engagement for the top interactive webinars across your instance.
+Use the [!UICONTROL Web Engagement] report to review the engagement for the most popular interactive webinars across your instance.
 
 _To view the report:_
 
@@ -40,9 +40,13 @@ The [!UICONTROL Web Engagement] report shows the top 10 most-viewed pages in you
 
 ## Filters {#filters}
 
-Use the following filter to narrow the report to a specific persona.
+Use the **[!UICONTROL Persona (Event)]** filter at the top of the report to narrow the page-view data. Open the filter list and select the values to include.
 
-* **[!UICONTROL Persona]** - Filter by the persona associated with the page views.
+* **[!UICONTROL Persona (Event)]** - Filter by the [derived persona](../audiences/personas.md#filter-by-derived-persona) associated with the page views. Default is [!UICONTROL No filter].
+
+![Web Engagement report with the Persona (Event) filter list open, showing available personas and the Reset all control.](./assets/reports-web-engagement-filters.png){width="700" zoomable="yes"}
+
+Select **[!UICONTROL Reset all]** to clear the filter and return to the default view.
 
 >[!NOTE]
 >
