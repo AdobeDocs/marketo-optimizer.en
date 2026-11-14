@@ -20,7 +20,9 @@ _To view the report:_
 1. In the left navigation, select **[!UICONTROL Reports]**.
 1. Click the _List_ icon ( ![List icon](../assets/do-not-localize/icon-table-of-contents.svg) ) and select **[!UICONTROL Email Engagement]** in the _[!UICONTROL Table of contents]_ panel.
 
-![Email Engagement report with Journey Name and Persona filters, a Last 30 days date range, and a table of email activity metrics.](./assets/reports-email-engagement.png){width="700" zoomable="yes"}
+![Email Engagement report with Journey Name (Event) and Persona (Event) filters, a Last 30 days date range, and a table of email activity metrics.](./assets/reports-email-engagement.png){width="700" zoomable="yes"}
+
+Use the **[!UICONTROL Journey Name (Event)]** and **[!UICONTROL Persona (Event)]** filters at the top of the report to narrow the email data. Open a filter list and select the values to include. See [Filters](#filters).
 
 You can [change the date range](./reports-overview.md#change-the-date-range) using the same date range picker available on other report sections.
 
@@ -52,7 +54,11 @@ Metric columns are grouped under **[!UICONTROL Email Activities]**.
 
 ## Filters {#filters}
 
-Use filters to narrow the report to a specific journey or persona. Select **[!UICONTROL Reset all]** to clear every filter and return to the default view.
+Use filters to narrow the report by journey or persona.
 
 * **[!UICONTROL Journey Name (Event)]** - Filter by the journey that sent the email. Default is [!UICONTROL No filter].
-* **[!UICONTROL Persona (Event)]** - Filter by the persona associated with the email. Default is [!UICONTROL No filter].
+* **[!UICONTROL Persona (Event)]** - Filter by the [derived persona](../audiences/personas.md#filter-by-derived-persona) associated with the email. Default is [!UICONTROL No filter].
+
+![Email Engagement report filters with four journeys selected and the Persona (Event) filter list open, showing available personas.](./assets/reports-email-engagement-filters.png){width="500" zoomable="yes"}
+
+Select **[!UICONTROL Reset all]** to clear every filter and return to the default view.

@@ -57,7 +57,7 @@ user-guide-description: Learn about Adobe Marketo Optimizer and how you can use 
 + Reports {#reports}
    + [Overview](./reports/reports-overview.md)
    + [Person Journey Overview](./reports/person-journey-overview-report.md)
-   + [Person Journey Individual](./reports/person-journey-individual-report.md)
+   + [Person Journey Details](./reports/person-journey-individual-report.md)
    + [Engagement](./reports/engagement-report.md)
    + [Email Engagement](./reports/email-engagement-report.md)
    + [Web Engagement](./reports/web-engagement-report.md)

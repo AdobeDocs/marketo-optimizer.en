@@ -22,15 +22,23 @@ _To view the report:_
 
 The [!UICONTROL Engagement] report includes two tiles.
 
-* **[!UICONTROL Engagement by People]** - Shows engagement across the people in your instance.
-* **[!UICONTROL People Engagement Over Time]** - Shows how people engagement changes over time.
+* **[!UICONTROL Engagement by people]** - Shows engagement across the people in your instance.
+* **[!UICONTROL Person engagement over time]** - Shows how people engagement changes over time.
 
->[!NOTE]
->
->Filters are not currently available on this report. Filtering options are planned for a future release.
-
-![Engagement report with a donut chart of engagement by people and a line chart of engagement over time](./assets/reports-engagement.png){width="700" zoomable="yes"}
+![Engagement report with Engagement Type Name (Event), Journey Name (Event), and Persona (Event) filters above engagement by people and person engagement over time charts](./assets/reports-engagement.png){width="700" zoomable="yes"}
 
 You can [change the date range](./reports-overview.md#change-the-date-range) for each report tile.
 
 Select **[!UICONTROL Share]** at the top of the report to download or schedule an export of all report data. See [_Export a report_](./reports-overview.md#export-a-report) in the Reports overview.
+
+## Filters {#filters}
+
+Use the filters at the top of the report to narrow the engagement data. Open a filter list and select the values to include.
+
+* **[!UICONTROL Engagement Type Name (Event)]** - Filter by the type of engagement, such as email. Default is [!UICONTROL No filter].
+* **[!UICONTROL Journey Name (Event)]** - Filter by the journey associated with the engagement. Default is [!UICONTROL No filter].
+* **[!UICONTROL Persona (Event)]** - Filter by the [derived persona](../audiences/personas.md#filter-by-derived-persona) associated with the engagement. Default is [!UICONTROL No filter].
+
+![Engagement report filters with Email, a journey, and CXO / EVP selected, and the Persona (Event) filter list open](./assets/reports-engagement-filters.png){width="500" zoomable="yes"}
+
+Select **[!UICONTROL Reset all]** to clear every filter and return to the default view.
