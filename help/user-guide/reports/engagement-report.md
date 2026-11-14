@@ -39,6 +39,6 @@ Use the filters at the top of the report to narrow the engagement data. Open a f
 * **[!UICONTROL Journey Name (Event)]** - Filter by the journey associated with the engagement. Default is [!UICONTROL No filter].
 * **[!UICONTROL Persona (Event)]** - Filter by the [derived persona](../audiences/personas.md#filter-by-derived-persona) associated with the engagement. Default is [!UICONTROL No filter].
 
-![Engagement report filters with Email, a journey, and CXO / EVP selected, and the Persona (Event) filter list open](./assets/reports-engagement-filters.png){width="700" zoomable="yes"}
+![Engagement report filters with Email, a journey, and CXO / EVP selected, and the Persona (Event) filter list open](./assets/reports-engagement-filters.png){width="500" zoomable="yes"}
 
 Select **[!UICONTROL Reset all]** to clear every filter and return to the default view.

@@ -44,7 +44,7 @@ Use the **[!UICONTROL Persona (Event)]** filter at the top of the report to narr
 
 * **[!UICONTROL Persona (Event)]** - Filter by the [derived persona](../audiences/personas.md#filter-by-derived-persona) associated with the page views. Default is [!UICONTROL No filter].
 
-![Web Engagement report with the Persona (Event) filter list open, showing available personas and the Reset all control.](./assets/reports-web-engagement-filters.png){width="700" zoomable="yes"}
+![Web Engagement report with the Persona (Event) filter list open, showing available personas and the Reset all control.](./assets/reports-web-engagement-filters.png){width="500" zoomable="yes"}
 
 Select **[!UICONTROL Reset all]** to clear the filter and return to the default view.
 

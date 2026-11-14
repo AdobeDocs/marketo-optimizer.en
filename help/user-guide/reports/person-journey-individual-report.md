@@ -75,4 +75,4 @@ The [!UICONTROL Email performance] table shows delivery and engagement metrics f
 
 The [!UICONTROL Journey activity flow] visualization shows the path that persons take through the journey, starting from the _[!UICONTROL Add Person to Journey]_ activity. Each node shows the number of views for that activity.
 
-![Journey activity flow visualization showing path views from Add Person to Journey through Send Email and email bounce activities.](./assets/reports-individual-journey-activity-flow.png){width="700" zoomable="yes"}
+![Journey activity flow visualization showing path views from Add Person to Journey through Send Email and email bounce activities.](./assets/reports-individual-journey-activity-flow.png){width="500" zoomable="yes"}

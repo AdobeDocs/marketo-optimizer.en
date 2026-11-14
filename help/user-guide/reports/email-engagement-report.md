@@ -59,6 +59,6 @@ Use filters to narrow the report by journey or persona.
 * **[!UICONTROL Journey Name (Event)]** - Filter by the journey that sent the email. Default is [!UICONTROL No filter].
 * **[!UICONTROL Persona (Event)]** - Filter by the [derived persona](../audiences/personas.md#filter-by-derived-persona) associated with the email. Default is [!UICONTROL No filter].
 
-![Email Engagement report filters with four journeys selected and the Persona (Event) filter list open, showing available personas.](./assets/reports-email-engagement-filters.png){width="700" zoomable="yes"}
+![Email Engagement report filters with four journeys selected and the Persona (Event) filter list open, showing available personas.](./assets/reports-email-engagement-filters.png){width="500" zoomable="yes"}
 
 Select **[!UICONTROL Reset all]** to clear every filter and return to the default view.
