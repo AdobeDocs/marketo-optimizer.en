@@ -48,7 +48,7 @@ Click **[!UICONTROL Edit email body]** to launch the email body design space, wh
 ## Email design tools {#email-design-tools}
 
 * **Top toolbar:** Save, Back, Switch to code editor, preview controls.
-* **Left panel:** Structures (column layouts), Contents (text, button, image, divider, social, HTML), Fragments, Templates, Navigation tree (DOM-style hierarchy of the email).
+* **Left panel:** Modules (prepared sections), Structures (column layouts), Contents (text, button, image, divider, social, HTML), Fragments, Templates, Navigation tree (DOM-style hierarchy of the email).
 * **Center canvas:** WYSIWYG editor with desktop and mobile preview.
 * **Right panel:** Settings and styles for the currently selected component, including content properties, background, border, padding, and personalization.
 
@@ -84,7 +84,7 @@ Use the visual content design space to define the structure and content of the e
 
    ![Create your email dialog](./assets/email-design-create-your-email-dialog.png){width="450"}
 
-1. [Add structure and content components](#structure-content) in the canvas.
+1. [Add modules](#add-modules) or [structure and content components](#structure-content) in the canvas.
 
 1. [Review and update links](#preview-and-edit-linked-urls).
 
@@ -155,6 +155,10 @@ This action copies the content into the visual email design space, where you can
 ![Choose a template provided by Adobe](./assets/templates-design-samples.png){width="800" zoomable="yes"}
 
 >[!ENDTABS]
+
+## Add modules {#add-modules}
+
+{{$include /help/_includes/content-design-modules.md}}
 
 ## Add structure and content {#structure-content}
 

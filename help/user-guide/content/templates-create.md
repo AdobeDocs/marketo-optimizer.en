@@ -1,6 +1,6 @@
 ---
 title: Create email templates
-description: Learn how to create email templates in Marketo Optimizer — create new, save an email from a journey as a template, or convert a design image to an email template.
+description: Learn how to create email templates in Marketo Optimizer, customize content modules, save an email as a template, or convert a design image to an email template.
 TQID: 'https://experienceleague.adobe.com/Hag-o6Hu-82rqnWHnDBgPD-dKApy5JGsPMD5cGFOCfA'
 product_v2:
   - id: a8deb403-4b0c-4f5a-95c6-5e5bedc292ed
@@ -19,22 +19,24 @@ topic_v2:
 
 # Create email templates
 
-You can create an email template in [!DNL Adobe Marketo Optimizer] in three ways:
+Create email templates in [!DNL Adobe Marketo Optimizer] using the visual design space. Email templates support prepared content modules and individual structure and content components.
+
+>[!NOTE]
+>
+>Only email templates are currently supported. Landing page templates are not currently available.
+
+For email templates, you can start in three ways:
 
 * **Build a new template** — Create a template in the template library using the visual email design space.
 * **Save from a journey email** — Save an email you have authored in a journey as a reusable template.
 * **Convert an image** — Upload a design image and use generative AI to convert it into an editable email template.
 
-## Build a new template {#build-new}
+## Build a new email template {#build-new}
 
 1. In the left navigation, expand **[!UICONTROL Content Management]** and select **[!UICONTROL Templates]**.
 1. Click **[!UICONTROL Create template]**.
 1. Enter a **[!UICONTROL Template name]** and optional **[!UICONTROL Description]**.
-1. Set the **[!UICONTROL Channel]** (type) for the template.
-
-   >[!NOTE]
-   >
-   >In this Beta release, only email templates are supported.
+1. Set the **[!UICONTROL Channel]** to Email.
 
    <!-- 1. Optionally add **[!UICONTROL Tags]** to categorize the template. -->
 
@@ -42,11 +44,23 @@ You can create an email template in [!DNL Adobe Marketo Optimizer] in three ways
 
 1. Click **[!UICONTROL Edit email body]** to access the content design space. 
 
-   See [Email authoring](email-authoring.md) for detailed information about content design.
+   [Add modules](#add-modules) or use [Email authoring](email-authoring.md) for detailed information about content design.
 
 1. Optionally enable **[!UICONTROL Governance]** and configure [content locking](template-content-governance.md) to restrict which parts of the template authors can edit when applying the template.
 
 1. Click **[!UICONTROL Save]**.
+
+## Add modules {#add-modules}
+
+In an email template, use modules to start from prepared sections and customize their content and styling.
+
+{{$include /help/_includes/content-design-modules.md}}
+
+### Add structure and content
+
+To build sections from scratch or extend a module, add structure and content components.
+
+{{$include /help/_includes/content-design-components-prime.md}}
 
 ## Save an email as a template {#save-as-template}
 

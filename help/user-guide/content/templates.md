@@ -14,11 +14,13 @@ feature_v2:
 
 # Email templates
 
-Email templates in [!DNL Adobe Marketo Optimizer] allow content specialists to build reusable email layouts independently, so marketing teams can apply them across account journeys without rebuilding designs each time.
+Email templates in [!DNL Adobe Marketo Optimizer] allow content specialists to build reusable email layouts independently, so marketing teams can reuse designs without rebuilding them each time.
 
 >[!NOTE]
 >
->In this Beta release, only email templates are supported.
+>Only email templates are currently supported. Landing page templates are not currently available.
+
+Use [content modules](./content-modules.md) when [creating email templates](./templates-create.md) to assemble layouts from prepared sections.
 
 When a template is applied to a new email, the content is copied at that point. Edits to the template do not affect emails that were previously created from it.
 
