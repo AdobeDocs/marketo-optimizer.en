@@ -91,6 +91,7 @@ user-guide-description: Learn about Adobe Marketo Optimizer and how you can use 
    + [Personalization](./content/personalization-expressions.md)
    + [Conditional content](./content/conditional-content.md)
    + Content design tools {#content-design}
+      + [Content modules](./content/content-modules.md)
       + [Structure components](./content/structure-components.md)
       + [Content components](./content/content-components.md)
       + [Custom CSS](./content/design-custom-css.md)
