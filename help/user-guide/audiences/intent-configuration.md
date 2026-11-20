@@ -137,7 +137,9 @@ The **[!UICONTROL Weighting]** column displays the number used in daily scoring,
 
 1. **Frequency**: how many times a lead has interacted with that content, factored into the averaging across a person's engagements.
 
-Formally, per engagement: `activity weight × content relevance`, averaged into a **daily score** with a **7-day exponential decay** applied so recent activity dominates, then min-max normalized to 0 to 1 across the current population and bucketed:
+For [!DNL Marketo Optimizer], initial bootstrapping of intent scores looks back two years of lead activity.
+
+Formally, per engagement: activity weight × content relevance, averaged into a daily score with a seven-day exponential decay applied so recent activity dominates. The decay mechanism runs every seven days: if a lead doesn’t engage in new activities, their intent score decays. The result is then min-max normalized to 0 to 1 across the current population and bucketed:
 
 | Final score | Intent level |
 | --- | --- |
