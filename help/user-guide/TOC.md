@@ -15,8 +15,9 @@ user-guide-description: Learn about Adobe Marketo Optimizer and how you can use 
    + [User management](./start/user-management.md)
    + [Email deliverability](./start/email-deliverability.md)
 + [Home page](./home-insights/home-page.md)
-+ Coworker capabilities {#coworker}
-   + [Chat interface](./agents/chat-interface.md)
++ CX Coworker in Marketo Optimizer {#coworker}
+   + [Overview](./agents/coworker-overview.md)
+   + [Chat panel](./agents/chat-interface.md)
    + [Skills](./agents/skills.md)
    + [Create program from brief](./agents/program-from-brief.md)
    + [Create audiences for programs](./agents/audience-creation.md)

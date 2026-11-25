@@ -31,7 +31,7 @@ The chat panel is embedded throughout [!DNL Adobe Marketo Optimizer]. It is wher
 Select the _Chat_ icon in the left navigation to open the panel. The panel header has four controls:
 
 | Control | Description |
-|---------|-------------|
+| --------- | ------------- |
 | **New conversation** | Start a fresh chat (clears the current thread). |
 | **Conversation history** | Open past conversations so you can reopen one. |
 | **Swap panels** | Move the chat panel to the other side of the workspace. |
@@ -49,7 +49,7 @@ There are two equally valid ways to get work done — you never have to use the 
 **Natural language** — Type your request the way you'd say it to a colleague:
 
 * _"Create a welcome journey for new trial signups."_
-* _"Why didn't john@acme.com enter this journey?"_
+* _"Why didn't `john@acme.com` enter this journey?"_
 * _"Compare my 'Q3 Webinar Attendees' and 'Enterprise Accounts' lists."_
 
 The agent matches your wording to the right skill behind the scenes and runs the appropriate workflow.
@@ -65,7 +65,7 @@ Use **/** to move through entries, **Enter** or **Tab** to select, and **Esc** t
 Menu entries are grouped into labelled sections:
 
 | Section | Contains |
-|---------|----------|
+| --------- | ---------- |
 | **Investigate** | Diagnostic, read-only lookups (for example, lead investigation, intent queries). |
 | **Validate** | QA and audit workflows. |
 | **Build** | Creation workflows (programs, journeys, lists, scoring). |
