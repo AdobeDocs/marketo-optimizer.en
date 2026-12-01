@@ -81,7 +81,7 @@ This flow authors a new email and personalizes it in the same conversation.
 
 1. **Select the sections to personalize**, such as the subject line or a body section, and review the generated variants.
 
-   Regenerate a variant if it does not fit. The number of persona cohorts is not fixed. It depends on your target group and your data.
+   Regenerate a variant if it is not suitable. The number of persona cohorts is not fixed. It depends on your target group and your data.
 
 1. **Save the email**.
 
@@ -131,7 +131,7 @@ Select **[!UICONTROL Personalize email]** from the _More_ menu of a draft email 
 
 1. **Review the generated variants.**
 
-   Variants can also vary by industry, such as a CXO in healthcare versus financial services. [!DNL Coworker] presents a **[!UICONTROL Personalized variants]** grid, one card per persona cohort, with a subject line, headline, body, and a **[!UICONTROL Preview]** option.
+   Variants can also differ by industry, such as a CXO in healthcare versus financial services. [!DNL Coworker] presents a **[!UICONTROL Personalized variants]** grid, one card per persona cohort, with a subject line, headline, body, and a **[!UICONTROL Preview]** option.
    
    Select the _Information_ icon on a card to see the insight for that variant (the persona it's based on and the engagement insight that informed it) and regenerate a variant if needed.
 
@@ -147,11 +147,35 @@ Select **[!UICONTROL Personalize email]** from the _More_ menu of a draft email 
 
 Whichever flow you start from, personalization produces a single _AI-personalized email_ stored in the AI Library. The email contains [conditional content](../content/conditional-content.md) blocks keyed by persona. To edit sections, open it in the [visual design space](../content/email-authoring.md), and to preview how each persona-keyed block resolves, use **[!UICONTROL Simulate Content]**.
 
-To use the email in a journey, add a [Send Email node](../marketing/action-nodes.md) and select **[!UICONTROL Use an AI-personalized email]**.
+The system adds an AI-personalized email to a journey differently than an email from the program tree. You select it from the AI Library inside the _Send email_ node, set a channel configuration, and it is published when you publish the journey.
 
-![Take an action - Send email - Use an AI-personalized email](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+1. In the journey canvas, select or add a [_Take an action_ node](../marketing/action-nodes.md#add-an-action-node) and set **[!UICONTROL Select action]** to **[!UICONTROL Send email]**.
 
-Then choose the saved email. Apply your configuration and business rules to the node as usual.
+1. Under _[!UICONTROL Email source]_, select **[!UICONTROL Use an AI-personalized email]**, then click **[!UICONTROL Select email]**.
+
+   ![Take an action - Send email - Use an AI-personalized email](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+
+1. In the _[!UICONTROL Select an AI-generated email]_ dialog, select the check box for the email you want and click **[!UICONTROL Select]**.
+
+   The dialog lists the emails saved in the AI Library.
+
+   ![Select an AI-generated email dialog](../marketing/assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+
+1. In the node properties, click **[!UICONTROL Edit Email]**.
+
+   The node now shows the email name, and the email appears under the journey in the programs tree with a red icon because it isn't published yet.
+
+1. In the **[!UICONTROL Actions]** tab, select the **[!UICONTROL Email channel configuration]**.
+
+   This configuration is required before the journey can be published.
+
+   ![Actions tab with the email channel configuration and the unpublished email under the journey in the programs tree](../marketing/assets/person-action-node-email-ai-channel-configuration.png){width="700" zoomable="yes"}
+
+1. Return to the journey and [publish it](../marketing/person-journeys.md#publish).
+
+When the journey is published, the AI-personalized email is published with it, and its icon under the journey in the programs tree changes from red to green. If the icon doesn't change right away, refresh the programs tree.
+
+![Green email icon displayed after the journey is published](../marketing/assets/person-action-node-email-ai-published.png){width="350"}
 
 ## Run-time behavior {#run-time-behavior}
 
