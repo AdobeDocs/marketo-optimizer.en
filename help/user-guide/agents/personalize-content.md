@@ -143,7 +143,7 @@ Select **[!UICONTROL Personalize email]** from the _More_ menu of a draft email 
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## Saved output and use in a journey {#saved-output}
+## Use saved output in a journey {#saved-output}
 
 Whichever flow you start from, personalization produces a single _AI-personalized email_ stored in the AI Library. The email contains [conditional content](../content/conditional-content.md) blocks keyed by persona. To edit sections, open it in the [visual design space](../content/email-authoring.md), and to preview how each persona-keyed block resolves, use **[!UICONTROL Simulate Content]**.
 
