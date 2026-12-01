@@ -21,7 +21,7 @@ topic_v2:
 ---
 # Create emails and add them to journeys
 
-[!DNL Adobe Marketo Optimizer] brings a modern, enterprise-grade email authoring and delivery experience to B2B marketers, so you can create, publish, and send emails from your programs and journeys.
+[!DNL Adobe Marketo Optimizer] provides a modern, enterprise-grade email authoring and delivery experience to B2B marketers, so you can create, publish, and send emails from your programs and journeys.
 
 Emails are standalone assets, so you don't need a journey to create one. [Create an email](#create-email-from-programs) inside a program or one of its folders, [publish it](#publish-email) when it's ready, and then [send it from any journey in that program](#add-email-from-journey).
 
@@ -56,7 +56,7 @@ The email state determines action availability:
 
 Make sure that your user role includes the following [product permissions](../start/permissions-reference.md) for the tasks that you perform:
 
-* **[!UICONTROL View B2B Programs]** and **[!UICONTROL View B2B Folders]** - View the programs and folders where emails reside.
+* **[!UICONTROL View B2B Programs]** and **[!UICONTROL View B2B Folders]** — View the programs and folders where emails reside.
 * **[!UICONTROL View B2B Emails]** - View email messages.
 * **[!UICONTROL Manage B2B Emails]** - Create, edit, duplicate, rename, delete, and publish emails.
 * **[!UICONTROL Manage B2B Person Journeys]** - Add or replace email actions in a person journey. For read-only access to journeys, use **[!UICONTROL View B2B Person Journeys]**.
@@ -65,7 +65,7 @@ Make sure that your user role includes the following [product permissions](../st
 Additional permissions are required only if you perform these related setup or sending tasks:
 
 * **[!UICONTROL Manage B2B Programs]** - Create a program if one does not already exist.
-* **[!UICONTROL Manage B2B Channels Configurations]** and **[!UICONTROL View B2B Email Settings]** - Create an email channel configuration. Administrators also need **[!UICONTROL Manage B2B Email Settings]** to configure email delivery settings.
+* **[!UICONTROL Manage B2B Channels Configurations]** and **[!UICONTROL View B2B Email Settings]** — Create an email channel configuration. Administrators also need **[!UICONTROL Manage B2B Email Settings]** to configure email delivery settings.
 * **[!UICONTROL Publish B2B Person Journeys]** - Publish the journey that sends the email.
 
 Before creating an email, confirm the following:
@@ -198,7 +198,7 @@ A draft email has three tabs: **[!UICONTROL Properties]**, **[!UICONTROL Actions
 
 1. Click **[!UICONTROL Edit email body]** to access the visual design tools and start [building your content](../content/email-authoring.md).
 
-   Alternatively, you can click **[!UICONTROL Code Editor]** to code your own content in plain HTML. If you have existing HTML to reuse for your email design, you can copy and paste it into the editor.
+   Alternatively, you can click **[!UICONTROL Code Editor]** to code your own content in plain HTML. If you have existing HTML to reuse for your email design, you can insert it into the editor.
 
 ### Check alerts {#alerts}
 
@@ -285,7 +285,7 @@ The duplicate is created as a draft with the same content and settings. Make you
 
 To send an email, add it to a journey in the same program. When you select an email, [!DNL Marketo Optimizer] makes a copy of it for that journey and publishes the copy automatically. Emails come from the programs tree, so [create and publish the email](#create-email-from-programs) first.
 
-You can use the same email in more than one journey. Each time you select it, a separate copy is created for that journey, and you can give each copy a unique name.
+You can use the same email in more than one journey. Each time you select it, a separate copy is created for that journey, and you can assign each copy a unique name.
 
 ### Select an email for a Send email action {#select-email-in-journey}
 
@@ -297,7 +297,16 @@ You can use the same email in more than one journey. Each time you select it, a 
 
    * **[!UICONTROL Pick an email from the program tree]** - Choose this option to use a published email from the journey's program or its folders.
 
-   * **[!UICONTROL Use an AI-personalized email]** - Choose this option to use an AI-generated email. These emails are optimized so that AI-assisted inbox clients ground their summaries and answers in your offers and calls to action.
+   * **[!UICONTROL Use an AI-personalized email]** - Choose this option to use an AI-generated email. The email bundles persona-based variants as conditional content, so each recipient automatically receives the version that matches their persona when the journey sends it.
+
+   The two email sources work differently in a journey:
+
+   | | Email from the program tree | AI-personalized email |
+   | --- | --- | --- |
+   | Choosing | _[!UICONTROL Select email]_ dialog, which lists published emails from the program and its folders | _[!UICONTROL Select an AI-generated email]_ dialog, which lists emails saved in the AI Library |
+   | Channel configuration | Defined in the selected email | Selected on the **[!UICONTROL Actions]** tab after you click **[!UICONTROL Edit Email]** |
+   | Publishing | As soon as you select it | When you publish the journey |
+   | Editing | Read-only | Editable with **[!UICONTROL Edit Email]** until the journey is published |
 
    ![Take an action - Email source](./assets/person-action-node-email-source.png){width="600"}
 
@@ -321,7 +330,7 @@ You can use the same email in more than one journey. Each time you select it, a 
 
    * **_AI-personalized email:_** In the _[!UICONTROL Select an AI-generated email]_ dialog, find and select the personalized email.
 
-      Select a personalized email from the list. The dialog lists the _AI-personalized emails_ stored in the AI Library. For more information, see Personalize email content by persona.
+      Select a personalized email from the list. The dialog lists the _AI-personalized emails_ stored in the AI Library. To finish setting up the email, including its channel configuration, see [Saved output and use in a journey](../agents/personalize-content.md#saved-output).
 
       ![Select an AI-generated email dialog](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}      
 
