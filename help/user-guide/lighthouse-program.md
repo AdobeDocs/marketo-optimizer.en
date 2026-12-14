@@ -18,7 +18,7 @@ Participating customers receive 90 days of access to [!DNL Adobe Marketo Optimiz
 
 During the program, participants get:
 
-* Access to [!DNL Adobe Marketo Optimizer] in their own [!DNL Marketo Engage] environment.
+* Access to [!DNL Marketo Optimizer] in their own [!DNL Marketo Engage] environment.
 * Weekly office hours with the Adobe team.
 * Program communications with guidance and updates.
 
@@ -26,12 +26,20 @@ The program is intended to help customers set up their use cases and provide pro
 
 ### Program entitlements {#program-entitlements}
 
+The following entitlements apply to the Lighthouse program only.
+
 | Item | Allocation |
 | --- | --- |
-| AI Credits | 500,000 |
+| AI Credits for [!DNL Coworker] in [!DNL Marketo Optimizer] | 500,000 |
 | Asset creation | Up to 25 unique assets per category, except emails (up to 50) |
 | Features | All features included in the product |
 | Program duration | 90 days |
+
+>[!IMPORTANT]
+>
+>The AI Credits in this program apply solely to [!DNL Coworker] usage within [!DNL Marketo Optimizer] during the Lighthouse program.
+>
+>Lighthouse program participation does not include or imply entitlement to [!DNL CX Enterprise] AI Credits or [!DNL CX Enterprise Coworker] credits.
 
 Asset creation limits apply to the following categories:
 
@@ -114,6 +122,10 @@ You can choose to:
 **Does this cost anything?**
 
 No purchase is required to participate. Continued access after the program requires a paid license.
+
+**Does the Lighthouse program include [!DNL CX Enterprise] AI Credits?**
+
+No. The program includes AI Credits for [!DNL Coworker] in [!DNL Marketo Optimizer] only, for use during the Lighthouse program. Participation does not include or imply entitlement to [!DNL CX Enterprise] AI Credits or [!DNL CX Enterprise Coworker] credits. See [Program entitlements](#program-entitlements).
 
 **Who do I contact with questions?**
 
