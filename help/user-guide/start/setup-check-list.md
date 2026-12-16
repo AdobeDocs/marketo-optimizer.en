@@ -17,7 +17,7 @@ Complete these tasks to enable functionality in your provisioned [!DNL Marketo O
 
 ## Enable user access {#enable-user-access}
 
-When provisioning is complete and sandboxes are bound, configure [!DNL Journey Optimizer B2B Edition] access for your team and users.
+When provisioning is complete and sandboxes are bound, configure [!DNL Marketo Optimizer] access for your team and users.
 
 <table>
 <thead>
@@ -33,8 +33,8 @@ When provisioning is complete and sandboxes are bound, configure [!DNL Journey O
 </tr>
 <tr>
 <td><img src="../assets/do-not-localize/icon-checkbox.svg" width="25" alt="Checkbox for task"/></td>
-<td>Create a Journey Optimizer B2B Edition product profile in the Admin Console (one-time/initial setup only)</td>
-<td><a href="./user-management.md#create-profile">Create profile</a></td>
+<td>Create a product profile in the Admin Console (one-time/initial setup only)</td>
+<td><a href="./user-management.md#config-profile">Create profile</a></td>
 </tr>
 <tr>
 <td><img src="../assets/do-not-localize/icon-checkbox.svg" width="25" alt="Checkbox for task"/></td>
